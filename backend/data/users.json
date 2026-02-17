@@ -1,0 +1,43 @@
+[
+  {
+    "id": "admin-sys-001",
+    "name": "System Admin",
+    "email": "sysadmin@crms.com",
+    "password": "$2a$10$IFkO6shJUWcZ5oAEqNAuJu4UBkO3mfsXh2E4DuZnz5LpJAjzUt0Bm",
+    "role": "admin"
+  },
+  {
+    "id": "61b32fa2-50d5-41d4-908f-1d2f54838f5a",
+    "name": "VIMALRAJ",
+    "email": "admin@mec.com",
+    "password": "$2a$10$N.TS762O9Jcu9Vvmwnn2SeDLyZuZDApR3aDQjmD8BEpfYezL8YWI2",
+    "role": "admin"
+  },
+  {
+    "id": "ba89e3e1-dec2-4273-9ad1-0f565e07e262",
+    "name": "samosa",
+    "email": "c1@mec.com",
+    "password": "$2a$10$D0LV1muUMT8eotMq5iMSqOByG2YgD3sAmqhg2kjJ2bCZQ5Xj9JAxi",
+    "role": "company"
+  },
+  {
+    "id": "464b2b3c-8f18-451a-95a4-678d9044b2f7",
+    "name": "jeeva",
+    "email": "j2@mec.com",
+    "password": "$2a$10$8j7l/jHO2wqVVlNK5jLJJOHlteArei4.XYwWEK0iC.aUTgj4LrA1u",
+    "role": "student",
+    "cgpa": 66,
+    "branch": "CSE"
+  },
+  {
+    "id": "2b6b7193-7d06-487e-a43c-d22c679d39ee",
+    "name": "VIMALRAJ",
+    "email": "mpalanimurugan.71@gmail.com",
+    "password": "$2a$10$pH10jJgz1EQdSC3TeAa0huC/LJZDndC0KxK0z3L8N.EGQBFDMJEoK",
+    "role": "student",
+    "cgpa": 5.5,
+    "branch": "CSE",
+    "isApproved": true,
+    "resume": "/uploads/resumes/2b6b7193-7d06-487e-a43c-d22c679d39ee-1770055010161-VIMALRAJ A RESUME (1).pdf"
+  }
+]

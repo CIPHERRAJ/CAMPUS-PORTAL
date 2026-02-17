@@ -1,0 +1,52 @@
+[
+  {
+    "id": "8bd8811a-d293-49cd-a816-99466b92ce4e",
+    "companyId": "ba89e3e1-dec2-4273-9ad1-0f565e07e262",
+    "companyName": "samosa",
+    "title": "JAVA DEV",
+    "description": "ADSS",
+    "skillsRequired": [
+      "JAVA",
+      "REACT",
+      "SQL",
+      "NODE"
+    ],
+    "minCGPA": 5.4,
+    "eligibleBranches": [
+      "CSE",
+      "ECE",
+      "AIDS"
+    ],
+    "salary": "3.4",
+    "deadline": "2026-02-02",
+    "applicants": [
+      "2b6b7193-7d06-487e-a43c-d22c679d39ee"
+    ],
+    "postedAt": "2026-02-02T17:56:08.657Z",
+    "isApproved": true
+  },
+  {
+    "id": "87d3d308-ddb6-422a-839f-e8644f167ffd",
+    "companyId": "ba89e3e1-dec2-4273-9ad1-0f565e07e262",
+    "companyName": "samosa",
+    "title": "PYTHON DEVELOPER",
+    "description": "dfgdsgf",
+    "skillsRequired": [
+      "JAVA",
+      "REACT",
+      "SQL",
+      "NODE"
+    ],
+    "minCGPA": 9.9,
+    "eligibleBranches": [
+      "CSE",
+      "ECE",
+      "AIDS"
+    ],
+    "salary": "7.7",
+    "deadline": "2026-02-08",
+    "applicants": [],
+    "postedAt": "2026-02-07T18:49:36.498Z",
+    "isApproved": true
+  }
+]
